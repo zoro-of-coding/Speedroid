@@ -35,8 +35,9 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.ui.theme.AmberAccent
-import com.example.ui.theme.CyanPrimary
 import com.example.ui.theme.EmeraldSecondary
+import com.example.ui.theme.PurplePrimary
+import com.example.ui.theme.PurpleSecondary
 import com.example.ui.theme.RoseAccent
 
 @Composable
@@ -45,8 +46,8 @@ fun CircularGauge(
     modifier: Modifier = Modifier,
     gaugeSize: Dp = 140.dp,
     strokeWidth: Dp = 12.dp,
-    primaryColor: Color = CyanPrimary,
-    secondaryColor: Color = Color(0xFF1E293B),
+    primaryColor: Color = PurplePrimary,
+    secondaryColor: Color = Color(0xFF1B1130),
     centerTitle: String,
     centerSubtitle: String
 ) {
@@ -58,8 +59,8 @@ fun CircularGauge(
 
     val colorGradient = when {
         percentage >= 85 -> listOf(RoseAccent, AmberAccent)
-        percentage >= 70 -> listOf(AmberAccent, CyanPrimary)
-        else -> listOf(CyanPrimary, EmeraldSecondary)
+        percentage >= 70 -> listOf(AmberAccent, PurplePrimary)
+        else -> listOf(PurplePrimary, PurpleSecondary)
     }
 
     Box(

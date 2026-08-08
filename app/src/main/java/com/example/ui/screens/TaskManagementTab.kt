@@ -60,8 +60,9 @@ import com.example.ui.components.CircularGauge
 import com.example.ui.components.MetricStatRow
 import com.example.ui.components.ProcessItemRow
 import com.example.ui.theme.AmberAccent
-import com.example.ui.theme.CyanPrimary
 import com.example.ui.theme.EmeraldSecondary
+import com.example.ui.theme.PurplePrimary
+import com.example.ui.theme.PurpleSecondary
 import com.example.ui.theme.RoseAccent
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -120,7 +121,7 @@ fun TaskManagementTab(
                                 Icon(
                                     imageVector = Icons.Default.Memory,
                                     contentDescription = null,
-                                    tint = CyanPrimary,
+                                    tint = PurplePrimary,
                                     modifier = Modifier.size(22.dp)
                                 )
                                 Spacer(modifier = Modifier.width(8.dp))
@@ -167,7 +168,7 @@ fun TaskManagementTab(
                                     label = "Used RAM",
                                     valueText = "${uiState.memoryInfo.usedRamMb} MB",
                                     progress = uiState.memoryInfo.usedRamMb / uiState.memoryInfo.totalRamMb.toFloat(),
-                                    barColor = CyanPrimary
+                                    barColor = PurplePrimary
                                 )
 
                                 Spacer(modifier = Modifier.height(10.dp))
@@ -269,7 +270,7 @@ fun TaskManagementTab(
                         shape = RoundedCornerShape(12.dp),
                         colors = OutlinedTextFieldDefaults.colors(
                             unfocusedBorderColor = MaterialTheme.colorScheme.outline,
-                            focusedBorderColor = CyanPrimary
+                            focusedBorderColor = PurplePrimary
                         )
                     )
 
@@ -287,7 +288,7 @@ fun TaskManagementTab(
                                 label = { Text(text = cat) },
                                 shape = RoundedCornerShape(20.dp),
                                 colors = FilterChipDefaults.filterChipColors(
-                                    selectedContainerColor = CyanPrimary,
+                                    selectedContainerColor = PurplePrimary,
                                     selectedLabelColor = MaterialTheme.colorScheme.background
                                 ),
                                 modifier = Modifier.testTag("filter_chip_$cat")
@@ -375,13 +376,13 @@ fun TaskManagementTab(
 
                         Surface(
                             shape = RoundedCornerShape(6.dp),
-                            color = CyanPrimary.copy(alpha = 0.2f)
+                            color = PurplePrimary.copy(alpha = 0.2f)
                         ) {
                             Text(
                                 text = process.category,
                                 fontSize = 12.sp,
                                 fontWeight = FontWeight.Bold,
-                                color = CyanPrimary,
+                                color = PurplePrimary,
                                 modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
                             )
                         }

@@ -3,6 +3,6 @@
     <item
         android:width="66dp"
         android:height="66dp"
-        android:drawable="@drawable/task_manager_icon_1786208035925"
+        android:drawable="@drawable/img_app_icon_1786210730645"
         android:gravity="center" />
 </layer-list>

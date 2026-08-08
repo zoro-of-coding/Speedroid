@@ -41,8 +41,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.data.local.OptimizationLog
 import com.example.ui.theme.AmberAccent
-import com.example.ui.theme.CyanPrimary
 import com.example.ui.theme.EmeraldSecondary
+import com.example.ui.theme.PurplePrimary
 import com.example.ui.theme.RoseAccent
 import java.text.SimpleDateFormat
 import java.util.Date
@@ -71,7 +71,7 @@ fun OptimizationHistorySection(
                     Icon(
                         imageVector = Icons.Default.History,
                         contentDescription = null,
-                        tint = CyanPrimary,
+                        tint = PurplePrimary,
                         modifier = Modifier.size(22.dp)
                     )
                     Spacer(modifier = Modifier.width(8.dp))
@@ -149,10 +149,10 @@ fun OptimizationHistorySection(
 @Composable
 fun LogItemRow(log: OptimizationLog) {
     val (icon: ImageVector, color) = when (log.type) {
-        "BOOST" -> Icons.Default.Speed to CyanPrimary
+        "BOOST" -> Icons.Default.Speed to PurplePrimary
         "JUNK_CLEAN" -> Icons.Default.CleaningServices to EmeraldSecondary
         "BATTERY_MODE" -> Icons.Default.BatteryChargingFull to AmberAccent
-        else -> Icons.Default.TaskAlt to CyanPrimary
+        else -> Icons.Default.TaskAlt to PurplePrimary
     }
 
     val timeFormatted = try {

@@ -40,8 +40,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.model.ProcessItem
 import com.example.ui.theme.AmberAccent
-import com.example.ui.theme.CyanPrimary
 import com.example.ui.theme.EmeraldSecondary
+import com.example.ui.theme.PurplePrimary
 import com.example.ui.theme.RoseAccent
 
 @Composable
@@ -72,11 +72,11 @@ fun ProcessItemRow(
         ) {
             // App Avatar Icon placeholder with first letter & vibrant category color
             val avatarColor = when (process.category) {
-                "Social" -> CyanPrimary
+                "Social" -> PurplePrimary
                 "Games" -> AmberAccent
                 "Media" -> EmeraldSecondary
                 "System" -> MaterialTheme.colorScheme.outline
-                else -> CyanPrimary
+                else -> PurplePrimary
             }
 
             Box(

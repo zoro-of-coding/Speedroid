@@ -1,6 +1,6 @@
 {
-  "name": "Task Manager & Optimizer",
-  "description": "Android Task Manager & System Optimizer with background process management, memory booster, battery monitoring, and storage cleaner.",
+  "name": "Speedroid",
+  "description": "Speedroid - Next-Gen Android System Optimizer, Task Manager, Debloater, and RAM & Animation Booster.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

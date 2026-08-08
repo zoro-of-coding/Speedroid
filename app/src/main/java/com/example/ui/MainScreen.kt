@@ -33,7 +33,8 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.data.local.OptimizationLog
 import com.example.ui.screens.SystemOptimizationTab
 import com.example.ui.screens.TaskManagementTab
-import com.example.ui.theme.CyanPrimary
+import com.example.ui.theme.PurplePrimary
+import com.example.ui.theme.PurpleSecondary
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -50,7 +51,7 @@ fun MainScreen(
             CenterAlignedTopAppBar(
                 title = {
                     Text(
-                        text = if (uiState.currentTab == 0) "Task Manager" else "System Optimizer",
+                        text = if (uiState.currentTab == 0) "Speedroid Task Manager" else "Speedroid System Optimizer",
                         fontSize = 19.sp,
                         fontWeight = FontWeight.Bold,
                         color = MaterialTheme.colorScheme.onSurface
@@ -85,9 +86,9 @@ fun MainScreen(
                         )
                     },
                     colors = NavigationBarItemDefaults.colors(
-                        selectedIconColor = CyanPrimary,
-                        selectedTextColor = CyanPrimary,
-                        indicatorColor = CyanPrimary.copy(alpha = 0.15f)
+                        selectedIconColor = PurplePrimary,
+                        selectedTextColor = PurplePrimary,
+                        indicatorColor = PurplePrimary.copy(alpha = 0.2f)
                     ),
                     modifier = Modifier.testTag("tab_task_manager")
                 )
@@ -104,15 +105,15 @@ fun MainScreen(
                     },
                     label = {
                         Text(
-                            text = "Optimizer",
+                            text = "Speed Optimizer",
                             fontSize = 12.sp,
                             fontWeight = if (uiState.currentTab == 1) FontWeight.Bold else FontWeight.Normal
                         )
                     },
                     colors = NavigationBarItemDefaults.colors(
-                        selectedIconColor = CyanPrimary,
-                        selectedTextColor = CyanPrimary,
-                        indicatorColor = CyanPrimary.copy(alpha = 0.15f)
+                        selectedIconColor = PurplePrimary,
+                        selectedTextColor = PurplePrimary,
+                        indicatorColor = PurplePrimary.copy(alpha = 0.2f)
                     ),
                     modifier = Modifier.testTag("tab_system_optimizer")
                 )
@@ -141,6 +142,13 @@ fun MainScreen(
                     onBoostRam = viewModel::boostRamNow,
                     onCleanJunk = viewModel::cleanJunkStorageNow,
                     onSelectPowerMode = viewModel::setPowerSavingMode,
+                    onToggleDebloat = viewModel::toggleDebloatOption,
+                    onToggleFastAnimations = viewModel::toggleFastAnimationsOption,
+                    onToggleDisableGraphicEffects = viewModel::toggleDisableGraphicEffectsOption,
+                    onToggleGameTurbo = viewModel::toggleGameTurboOption,
+                    onToggleAutoPurgeCache = viewModel::toggleAutoPurgeCacheOption,
+                    onToggleStrictBackgroundLimit = viewModel::toggleStrictBackgroundLimitOption,
+                    onToggleDebloatPackage = viewModel::toggleDebloatBloatwarePackage,
                     onClearHistory = viewModel::clearOptimizationHistory
                 )
             }

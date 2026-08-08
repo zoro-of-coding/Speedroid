@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "Task Manager"
+rootProject.name = "Speedroid"
 
 include(":app")

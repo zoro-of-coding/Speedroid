@@ -11,13 +11,13 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
 
 private val DarkColorScheme = darkColorScheme(
-    primary = CyanPrimary,
+    primary = PurplePrimary,
     onPrimary = DarkBackground,
-    primaryContainer = DarkSurfaceVariant,
-    onPrimaryContainer = CyanPrimary,
-    secondary = EmeraldSecondary,
+    primaryContainer = PurpleContainer,
+    onPrimaryContainer = PurplePrimary,
+    secondary = PurpleSecondary,
     onSecondary = DarkBackground,
-    tertiary = AmberAccent,
+    tertiary = CyanAccent,
     background = DarkBackground,
     onBackground = TextPrimaryDark,
     surface = DarkSurface,
@@ -29,13 +29,13 @@ private val DarkColorScheme = darkColorScheme(
 )
 
 private val LightColorScheme = lightColorScheme(
-    primary = CyanPrimaryVariant,
+    primary = PurplePrimaryVariant,
     onPrimary = LightSurface,
     primaryContainer = LightSurfaceVariant,
-    onPrimaryContainer = CyanPrimaryVariant,
-    secondary = EmeraldSecondary,
+    onPrimaryContainer = PurplePrimaryVariant,
+    secondary = PurpleSecondary,
     onSecondary = LightSurface,
-    tertiary = AmberAccent,
+    tertiary = CyanAccent,
     background = LightBackground,
     onBackground = TextPrimaryLight,
     surface = LightSurface,
@@ -47,8 +47,8 @@ private val LightColorScheme = lightColorScheme(
 )
 
 @Composable
-fun TaskManagerTheme(
-    darkTheme: Boolean = true, // Default to sleek tech dark theme
+fun SpeedroidTheme(
+    darkTheme: Boolean = true, // Default to ultra dark purple & black theme
     dynamicColor: Boolean = false,
     content: @Composable () -> Unit
 ) {
@@ -66,5 +66,14 @@ fun TaskManagerTheme(
         typography = Typography,
         content = content
     )
+}
+
+@Composable
+fun TaskManagerTheme(
+    darkTheme: Boolean = true,
+    dynamicColor: Boolean = false,
+    content: @Composable () -> Unit
+) {
+    SpeedroidTheme(darkTheme = darkTheme, dynamicColor = dynamicColor, content = content)
 }
 
