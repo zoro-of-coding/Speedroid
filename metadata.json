@@ -1,0 +1,6 @@
+{
+  "name": "Task Manager & Optimizer",
+  "description": "Android Task Manager & System Optimizer with background process management, memory booster, battery monitoring, and storage cleaner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
